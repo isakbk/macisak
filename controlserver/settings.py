@@ -30,7 +30,7 @@ REST_FRAMEWORK = {
     "DEFAULT_RENDERER_CLASSES": ["rest_framework.renderers.JSONRenderer"],
 }
 
-ALLOWED_HOSTS = ["yourname.pythonanywhere.com"]   # तपाईंको domain
+ALLOWED_HOSTS = ["macisak.pythonanywhere.com"]   # तपाईंको domain
 
 # Application definition
 
